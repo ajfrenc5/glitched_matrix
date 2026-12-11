@@ -3,24 +3,87 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Page description">
-  <title>Glitched Matrix</title>
+  <meta name="description" content="Precision EV charging and permanent architectural LED lighting installations.">
+  <title>BRAND_NAME | EV Charging &amp; Permanent Lighting</title>
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/script.js" defer></script>
 </head>
 <body>
   <header>
-    <nav aria-label="Primary Navigation">
-      <!-- Navigation links -->
-    </nav>
+    <div class="container nav-wrapper">
+      <a href="#" class="brand" aria-label="Home">
+        <span class="badge">SYS</span>
+        <strong>BRAND_NAME</strong>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-controls="primary-nav"
+        aria-expanded="false"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="hamburger-icon" aria-hidden="true"></span>
+        <span>MENU</span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#ev-chargers">EV Chargers</a></li>
+          <li><a href="#permanent-lighting">Permanent Lighting</a></li>
+          <li><a href="#contact" class="btn">Request Quote</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <!-- Main page content -->
+  <main class="container">
+    <section class="hero card" aria-labelledby="hero-heading">
+      <div class="hero-content">
+        <span class="badge">STATUS: LICENSED &amp; INSURED // EST. 2026</span>
+        <h1 id="hero-heading">Precision EV Charging &amp; Permanent Architectural Lighting</h1>
+        <p>
+          Commercial-grade Level 2 EVSE installations and weather-sealed architectural LED systems engineered for clean aesthetics, smart load management, and long-term reliability.
+        </p>
+        <div class="hero-actions">
+          <a href="#ev-chargers" class="btn">Explore EV Chargers</a>
+          <a href="#permanent-lighting" class="btn btn-secondary">Permanent Lighting</a>
+        </div>
+      </div>
+
+      <aside class="hero-specs" aria-label="System Highlights">
+        <div class="spec-row">
+          <span class="spec-label">EV OUTPUT</span>
+          <span class="spec-value">Up to 48A / 11.5 kW</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">LED RATING</span>
+          <span class="spec-value">IP68 Architectural Track</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">CONTROL</span>
+          <span class="spec-value">App &amp; Smart Load Sync</span>
+        </div>
+      </aside>
+    </section>
+
+    <section id="ev-chargers" aria-labelledby="ev-heading">
+      <span class="badge">01 // Level 2 &amp; Commercial</span>
+      <h2 id="ev-heading">EV Chargers</h2>
+      <!-- EV charger services & specs -->
+    </section>
+
+    <section id="permanent-lighting" aria-labelledby="lighting-heading">
+      <span class="badge">02 // Architectural LED</span>
+      <h2 id="lighting-heading">Permanent Lighting</h2>
+      <!-- Permanent lighting services & specs -->
+    </section>
   </main>
 
   <footer>
-    <!-- Footer content -->
+    <div class="container">
+      <!-- Footer content -->
+    </div>
   </footer>
 </body>
 </html>
